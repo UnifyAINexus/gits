@@ -1,0 +1,6 @@
+# 用户特定的配置文件
+.gits.toml
+
+# Cargo 生成的文件
+/target/
+Cargo.lock

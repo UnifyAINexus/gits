@@ -1,0 +1,18 @@
+[package]
+name = "gits"
+version = "0.1.0"
+edition = "2021"
+description = "一个 Git 多平台推送工具，支持同时推送到 GitHub 和 cnb.cool"
+authors = ["Developer"]
+license = "MIT"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+anyhow = "1"
+thiserror = "1"
+colored = "2"
+comfy-table = "7"
+dirs = "5"
+git2 = "0.18"

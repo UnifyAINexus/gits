@@ -1,0 +1,23 @@
+# gits 配置文件示例
+# 将此文件复制为 .gits.toml 放在项目根目录
+# 或复制为 ~/.gits/config.toml 作为全局配置
+
+[settings]
+# 默认推送分支
+default_branch = "main"
+# 是否并行推送
+parallel_push = false
+# 推送前是否自动 fetch
+auto_fetch = true
+
+# GitHub 远程仓库
+[[remotes]]
+name = "github"
+url = "https://github.com/UnifyAINexus/gits.git"
+enabled = true
+
+# cnb.cool 远程仓库
+[[remotes]]
+name = "cnb"
+url = "https://cnb.cool/paimon/proxy/gits.git"
+enabled = true
